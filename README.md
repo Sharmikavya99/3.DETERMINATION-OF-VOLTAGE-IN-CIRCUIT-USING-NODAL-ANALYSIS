@@ -20,6 +20,27 @@ In electric circuits analysis, nodal analysis, node-voltage analysis, or the bra
 
 **Circuit diagram**
 
+<img width="1061" height="495" alt="Screenshot 2025-10-23 224256" src="https://github.com/user-attachments/assets/cc5aa33c-f8e1-4205-b78f-94ada6260ec9" />
+
+
+
+**THEORETICAL CALCULATION:**
+
+<img width="1113" height="314" alt="Screenshot 2025-10-23 224504" src="https://github.com/user-attachments/assets/95c67fb1-b220-4696-8334-dd4f0166d11c" />
+
+<img width="728" height="554" alt="Screenshot 2025-10-23 224652" src="https://github.com/user-attachments/assets/fd110de8-a9d0-486c-8169-4ca4bab0eb74" />
+
+<img width="606" height="545" alt="Screenshot 2025-10-23 224755" src="https://github.com/user-attachments/assets/4c2f8056-8761-4434-b959-561c02db7791" />
+
+
+**OBSERVATION TABLE:**
+
+<img width="908" height="394" alt="Screenshot 2025-10-23 224906" src="https://github.com/user-attachments/assets/41077e2f-2019-4cf9-b9b5-397f567153bc" />
+
+
+**MARKS SPLITUP:**
+
+<img width="938" height="495" alt="Screenshot 2025-10-23 225017" src="https://github.com/user-attachments/assets/ea4a9378-48f0-42f4-8abb-6afdaafee92a" />
 
  
 **PROCEDURE:**
