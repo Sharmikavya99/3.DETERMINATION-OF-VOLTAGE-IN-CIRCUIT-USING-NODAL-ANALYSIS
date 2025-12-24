@@ -20,6 +20,11 @@ In electric circuits analysis, nodal analysis, node-voltage analysis, or the bra
 
 **Circuit diagram**
 
+<img width="861" height="1280" alt="image" src="https://github.com/user-attachments/assets/d991839a-78a5-4c11-99f8-c89c5d71d374" />
+
+<img width="819" height="1280" alt="image" src="https://github.com/user-attachments/assets/bc2e7d38-a536-4359-80d9-4f124ababe9e" />
+
+
 
  
 **PROCEDURE:**
@@ -38,12 +43,15 @@ In electric circuits analysis, nodal analysis, node-voltage analysis, or the bra
 
 **RESULT:**
 
-Thus, the Nodal analysis is verified practically and theoretically. The resultant voltages for 	V supply are:
+<img width="1080" height="577" alt="image" src="https://github.com/user-attachments/assets/88eb36ba-ca38-48d1-ad39-9836196c6180" />
 
-a)	The voltage V1 is	V.
 
-b)	The voltage V2 is	V.
+Thus, the Nodal analysis is verified practically and theoretically. The resultant voltages for 2V supply are:
 
-c)	The voltage V3 is	V.
+a)	The voltage V1 is	0.638V.
+
+b)	The voltage V2 is	0.186V.
+
+c)	The voltage V3 is	0.452V.
 
 
