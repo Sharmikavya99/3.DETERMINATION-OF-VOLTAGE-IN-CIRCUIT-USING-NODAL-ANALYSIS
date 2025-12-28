@@ -19,6 +19,8 @@ To determine the voltage in the circuit using nodal analysis both theoretically 
 In electric circuits analysis, nodal analysis, node-voltage analysis, or the branch current method is a method of determining the voltage (potential difference) between "nodes" (points where elements or branches connect) in an electrical circuit in terms of the branch currents.
 
 **Circuit diagram**
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/afba4fc0-6c99-4ce1-8e66-eb4bd409478b" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/43dcf01a-39c2-4c48-86a7-b54fe663caf2" />
 
 
  
@@ -37,6 +39,7 @@ In electric circuits analysis, nodal analysis, node-voltage analysis, or the bra
 6.	Using the tabulated values, verify Kirchoff’s laws practically, and verify it theoretically.
 
 **RESULT:**
+![WhatsApp Image 2025-12-28 at 19 23 05](https://github.com/user-attachments/assets/8f3990e2-cb3f-4459-be27-7d20fe915a93)
 
 Thus, the Nodal analysis is verified practically and theoretically. The resultant voltages for 	V supply are:
 
