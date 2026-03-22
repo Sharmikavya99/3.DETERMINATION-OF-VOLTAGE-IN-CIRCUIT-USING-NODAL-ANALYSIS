@@ -20,8 +20,18 @@ In electric circuits analysis, nodal analysis, node-voltage analysis, or the bra
 
 **Circuit diagram**
 
+<img width="1600" height="1299" alt="image" src="https://github.com/user-attachments/assets/48960dec-a7c0-4167-acfd-de16b9bcd0d0" />
 
- 
+ **Tabular column**
+
+ <img width="1600" height="1474" alt="image" src="https://github.com/user-attachments/assets/5e8bb611-7fee-43dc-bcbb-498d26c3d54d" />
+
+**Calculation**
+
+<img width="764" height="1597" alt="image" src="https://github.com/user-attachments/assets/cb7510ae-8c1e-45fb-ac8d-7a5d6a3678c9" />
+
+<img width="786" height="1600" alt="image" src="https://github.com/user-attachments/assets/263c2221-5593-4b1f-8cbc-c42929321e1e" />
+
 **PROCEDURE:**
 
 1.	Give connections as per the circuit diagram.
